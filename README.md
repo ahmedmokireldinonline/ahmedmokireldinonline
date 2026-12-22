@@ -63,7 +63,6 @@ Desktop programs for Windows. Each one has its own repository with what it does,
 | **ChatixPro Sender** | Sends WhatsApp messages from your own phone to a list of numbers: campaigns, AI-written text and a live send queue. | [chatixpro-sender](https://github.com/ahmedmokireldinonline/chatixpro-sender) |
 | **Data Search (Data-Pro)** | Internal tool: searches large people-and-ID databases, merges them and exports the results. Not published for download. | [data-search](https://github.com/ahmedmokireldinonline/data-search) |
 | **Printer Control** | Print queue control and diagnostics: pause and resume jobs, and see why a job failed. | [printer-control](https://github.com/ahmedmokireldinonline/printer-control) |
-| **MarketScout** | Desktop data collection: pick a keyword and a country, preview the matches, collect them and export a report. | [marketscout](https://github.com/ahmedmokireldinonline/marketscout) |
 
 ## Contact
 
@@ -75,4 +74,5 @@ Desktop programs for Windows. Each one has its own repository with what it does,
   <a href="https://www.instagram.com/ahmedmokireldin/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://github.com/ahmedmokireldinonline"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
+
 
