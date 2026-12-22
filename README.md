@@ -24,7 +24,7 @@ I build software and growth systems. For 13+ years I have worked with small comp
   <img src="https://img.shields.io/badge/TikTok%20Ads-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok Ads" />
   <img src="https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white" alt="Make" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/SendPulse-1A1A1A?style=flat-square&logo=minutemailer&logoColor=white" alt="SendPulse" />
+  <img src="https://img.shields.io/badge/SendPulse-1A1A1A?style=flat-square" alt="SendPulse" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
 </p>
