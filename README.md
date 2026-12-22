@@ -10,6 +10,12 @@
 
 I build software and growth systems. For 13+ years I have worked with small companies and startups, building SaaS products, Android apps and the marketing systems that put them in front of the right people. I like shipping tools that a business can actually run on: simple to install, clear on screen, and built around how the work is done.
 
+## Experience
+
+- **Growth marketing and media buying** - running and scaling paid campaigns on Meta and TikTok, and the tracking and reporting that keeps them honest.
+- **Automation and AI** - connecting the tools a business already uses (Make, n8n, SendPulse) so leads, follow-up and reporting run without someone watching them.
+- **SaaS and Android development** - building the products themselves: dashboards, CRMs and mobile apps that small teams use every day.
+
 ## Skills
 
 <p>
@@ -29,6 +35,13 @@ I build software and growth systems. For 13+ years I have worked with small comp
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
 </p>
 
+## AI work
+
+- **Custom LLM training and models** - training and tuning models on a business's own data, and running them where the work happens.
+- **AI assistants for customer follow-up** - assistants that answer, qualify and follow up with leads, so no enquiry sits unanswered.
+- **WhatsApp automation** - automated conversations and notifications on WhatsApp, wired into the rest of the stack.
+- **AI provider integration inside my own apps** - my apps talk to AI providers directly, so the assistant lives inside the tool the team already uses.
+
 ## المشاريع
 
 | App | What it does | Links |
@@ -38,6 +51,8 @@ I build software and growth systems. For 13+ years I have worked with small comp
 | **Hisabaty** | Turns bank and InstaPay SMS into financial reports, plus ride earnings from the driver apps. | [Repo](https://github.com/ahmedmokireldinonline/hisabaty) · [Download](https://github.com/ahmedmokireldinonline/hisabaty/releases/latest) |
 | **ID Extractor** | Collects Facebook IDs from commenters, reactors and group members. | [Repo](https://github.com/ahmedmokireldinonline/id-extractor-android) · [Download](https://github.com/ahmedmokireldinonline/id-extractor-android/releases/latest) |
 | **MADAR** | A one-thumb arcade game for Android. | [Repo](https://github.com/ahmedmokireldinonline/madar) · [Download](https://github.com/ahmedmokireldinonline/madar/releases/latest) |
+
+**Data-Pro** is the internal data-search tool I use inside the company: it searches large people-and-ID databases, merges several of them, and exports the results. It is a private repository and it is not published for download.
 
 ## Contact
 
