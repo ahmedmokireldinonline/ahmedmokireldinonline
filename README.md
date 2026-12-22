@@ -4,6 +4,8 @@
 
 ### Growth &amp; Software Builder
 
+<img src="https://readme-typing-svg.demolab.com?font=Readex+Pro&weight=500&size=22&duration=2600&pause=700&color=1F3A5F&center=true&vCenter=true&width=620&lines=SaaS+products+and+Android+apps;Growth+marketing+and+media+buying;Automation+and+AI+systems;13%2B+years+building+for+businesses;Designed%2C+built+and+shipped" alt="SaaS products and Android apps, growth marketing and media buying, automation and AI" />
+
 **Growth marketing and media buying · Automation and AI · SaaS and Android development**
 
 </div>
@@ -42,7 +44,7 @@ I build software and growth systems. For 13+ years I have worked with small comp
 - **WhatsApp automation** - automated conversations and notifications on WhatsApp, wired into the rest of the stack.
 - **AI provider integration inside my own apps** - my apps talk to AI providers directly, so the assistant lives inside the tool the team already uses.
 
-## المشاريع
+## Projects
 
 | App | What it does | Get a licensed copy |
 | --- | --- | --- |
@@ -77,5 +79,4 @@ Desktop programs for Windows. Each one has its own repository with what it does,
   <a href="https://www.instagram.com/ahmedmokireldin/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://github.com/ahmedmokireldinonline"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
-
 
