@@ -44,26 +44,17 @@ I build software and growth systems. For 13+ years I have worked with small comp
 
 ## المشاريع
 
-| App | What it does | Download |
+| App | What it does | Get a licensed copy |
 | --- | --- | --- |
-| **[Safqa](https://github.com/ahmedmokireldinonline/safqa)** | CRM for real-estate brokers: properties, clients, offers and deals. | [APK](https://github.com/ahmedmokireldinonline/safqa/releases/latest) |
-| **[Call Book](https://github.com/ahmedmokireldinonline/call-book)** | Contacts app that reads the Truecaller name for a number and keeps your notes, tasks and reminders. | [APK](https://github.com/ahmedmokireldinonline/call-book/releases/latest) |
-| **[Hisabaty](https://github.com/ahmedmokireldinonline/hisabaty)** | Turns bank and InstaPay SMS into financial reports, plus ride earnings from the driver apps. | [APK](https://github.com/ahmedmokireldinonline/hisabaty/releases/latest) |
-| **[ID Extractor](https://github.com/ahmedmokireldinonline/id-extractor-android)** | Collects Facebook IDs from commenters, reactors and group members. | [APK](https://github.com/ahmedmokireldinonline/id-extractor-android/releases/latest) |
+| **[Safqa](https://github.com/ahmedmokireldinonline/safqa)** | CRM for real-estate brokers: properties, clients, offers and deals. | [WhatsApp](https://wa.me/201012025650) |
+| **[Call Book](https://github.com/ahmedmokireldinonline/call-book)** | Contacts app that reads the Truecaller name for a number and keeps your notes, tasks and reminders. | [WhatsApp](https://wa.me/201012025650) |
+| **[Hisabaty](https://github.com/ahmedmokireldinonline/hisabaty)** | Turns bank and InstaPay SMS into financial reports, plus ride earnings from the driver apps. | [WhatsApp](https://wa.me/201012025650) |
+| **[ID Extractor](https://github.com/ahmedmokireldinonline/id-extractor-android)** | Collects Facebook IDs from commenters, reactors and group members. | [WhatsApp](https://wa.me/201012025650) |
 | **[MADAR](https://github.com/ahmedmokireldinonline/madar)** | A one-thumb arcade game for Android. | [APK](https://github.com/ahmedmokireldinonline/madar/releases/latest) |
 
-**Data-Pro** is the internal data-search tool I use inside the company: it searches large people-and-ID databases, merges several of them, and exports the results. It is not published for download. The [Data Search](https://github.com/ahmedmokireldinonline/data-search) repository shows what it does.
+The four tools above are licensed per device: message me on WhatsApp (+20 101 202 5650) and I will send a licensed copy with a serial for your device. MADAR is a game and is free to download from its release page.
 
-## Windows apps
-
-Desktop programs for Windows. Each one has its own repository with what it does, its requirements and how it is licensed.
-
-| App | What it does | Repository |
-| --- | --- | --- |
-| **ChatixPro Sender** | Sends WhatsApp messages from your own phone to a list of numbers: campaigns, AI-written text and a live send queue. | [chatixpro-sender](https://github.com/ahmedmokireldinonline/chatixpro-sender) |
-| **Data Search (Data-Pro)** | Internal tool: searches large people-and-ID databases, merges them and exports the results. Not published for download. | [data-search](https://github.com/ahmedmokireldinonline/data-search) |
-| **Printer Control** | Print queue control and diagnostics: pause and resume jobs, and see why a job failed. | [printer-control](https://github.com/ahmedmokireldinonline/printer-control) |
-| **MarketScout** | Desktop data collection: pick a keyword and a country, preview the matches, collect them and export a report. | [marketscout](https://github.com/ahmedmokireldinonline/marketscout) |
+**Data-Pro** is the internal data-search tool I use inside the company: it searches large people-and-ID databases, merges several of them, and exports the results. It is a private repository and it is not published for download.
 
 ## Contact
 
@@ -75,6 +66,3 @@ Desktop programs for Windows. Each one has its own repository with what it does,
   <a href="https://www.instagram.com/ahmedmokireldin/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://github.com/ahmedmokireldinonline"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
-
-
-
