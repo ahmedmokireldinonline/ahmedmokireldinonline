@@ -4,7 +4,7 @@
 
 ### Growth &amp; Software Builder
 
-<img src="https://readme-typing-svg.demolab.com?font=Readex+Pro&size=20&duration=3000&pause=1000&color=1F3A5F&center=true&vCenter=true&width=560&lines=SaaS+products+and+Android+apps;13%2B+years+building+for+businesses;Growth+systems+%2B+code" alt="SaaS products and Android apps" />
+**Growth marketing and media buying · Automation and AI · SaaS and Android development**
 
 </div>
 
