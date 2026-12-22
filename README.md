@@ -6,7 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Readex+Pro&weight=500&size=22&duration=2600&pause=700&color=1F3A5F&center=true&vCenter=true&width=620&lines=SaaS+products+and+Android+apps;Growth+marketing+and+media+buying;Automation+and+AI+systems;13%2B+years+building+for+businesses;Designed%2C+built+and+shipped" alt="SaaS products and Android apps, growth marketing and media buying, automation and AI" />
 
-**Growth marketing and media buying · Automation and AI · SaaS and Android development**
 
 </div>
 
