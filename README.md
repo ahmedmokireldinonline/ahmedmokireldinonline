@@ -52,7 +52,18 @@ I build software and growth systems. For 13+ years I have worked with small comp
 | **[ID Extractor](https://github.com/ahmedmokireldinonline/id-extractor-android)** | Collects Facebook IDs from commenters, reactors and group members. | [APK](https://github.com/ahmedmokireldinonline/id-extractor-android/releases/latest) |
 | **[MADAR](https://github.com/ahmedmokireldinonline/madar)** | A one-thumb arcade game for Android. | [APK](https://github.com/ahmedmokireldinonline/madar/releases/latest) |
 
-**Data-Pro** is the internal data-search tool I use inside the company: it searches large people-and-ID databases, merges several of them, and exports the results. It is a private repository and it is not published for download.
+**Data-Pro** is the internal data-search tool I use inside the company: it searches large people-and-ID databases, merges several of them, and exports the results. It is not published for download. The [Data Search](https://github.com/ahmedmokireldinonline/data-search) repository shows what it does.
+
+## Windows apps
+
+Desktop programs for Windows. Each one has its own repository with what it does, its requirements and how it is licensed.
+
+| App | What it does | Repository |
+| --- | --- | --- |
+| **ChatixPro Sender** | Sends WhatsApp messages from your own phone to a list of numbers: campaigns, AI-written text and a live send queue. | [chatixpro-sender](https://github.com/ahmedmokireldinonline/chatixpro-sender) |
+| **Data Search (Data-Pro)** | Internal tool: searches large people-and-ID databases, merges them and exports the results. Not published for download. | [data-search](https://github.com/ahmedmokireldinonline/data-search) |
+| **Printer Control** | Print queue control and diagnostics: pause and resume jobs, and see why a job failed. | [printer-control](https://github.com/ahmedmokireldinonline/printer-control) |
+| **MarketScout** | Desktop data collection: pick a keyword and a country, preview the matches, collect them and export a report. | [marketscout](https://github.com/ahmedmokireldinonline/marketscout) |
 
 ## Contact
 
@@ -64,3 +75,4 @@ I build software and growth systems. For 13+ years I have worked with small comp
   <a href="https://www.instagram.com/ahmedmokireldin/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://github.com/ahmedmokireldinonline"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
+
