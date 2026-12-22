@@ -44,13 +44,13 @@ I build software and growth systems. For 13+ years I have worked with small comp
 
 ## المشاريع
 
-| App | What it does | Links |
+| App | What it does | Download |
 | --- | --- | --- |
-| **Safqa** | CRM for real-estate brokers: properties, clients, offers and deals. | [Repo](https://github.com/ahmedmokireldinonline/safqa) · [Download](https://github.com/ahmedmokireldinonline/safqa/releases/latest) |
-| **Call Book** | Contacts app that reads the Truecaller name for a number and keeps your notes, tasks and reminders. | [Repo](https://github.com/ahmedmokireldinonline/call-book) · [Download](https://github.com/ahmedmokireldinonline/call-book/releases/latest) |
-| **Hisabaty** | Turns bank and InstaPay SMS into financial reports, plus ride earnings from the driver apps. | [Repo](https://github.com/ahmedmokireldinonline/hisabaty) · [Download](https://github.com/ahmedmokireldinonline/hisabaty/releases/latest) |
-| **ID Extractor** | Collects Facebook IDs from commenters, reactors and group members. | [Repo](https://github.com/ahmedmokireldinonline/id-extractor-android) · [Download](https://github.com/ahmedmokireldinonline/id-extractor-android/releases/latest) |
-| **MADAR** | A one-thumb arcade game for Android. | [Repo](https://github.com/ahmedmokireldinonline/madar) · [Download](https://github.com/ahmedmokireldinonline/madar/releases/latest) |
+| **[Safqa](https://github.com/ahmedmokireldinonline/safqa)** | CRM for real-estate brokers: properties, clients, offers and deals. | [APK](https://github.com/ahmedmokireldinonline/safqa/releases/latest) |
+| **[Call Book](https://github.com/ahmedmokireldinonline/call-book)** | Contacts app that reads the Truecaller name for a number and keeps your notes, tasks and reminders. | [APK](https://github.com/ahmedmokireldinonline/call-book/releases/latest) |
+| **[Hisabaty](https://github.com/ahmedmokireldinonline/hisabaty)** | Turns bank and InstaPay SMS into financial reports, plus ride earnings from the driver apps. | [APK](https://github.com/ahmedmokireldinonline/hisabaty/releases/latest) |
+| **[ID Extractor](https://github.com/ahmedmokireldinonline/id-extractor-android)** | Collects Facebook IDs from commenters, reactors and group members. | [APK](https://github.com/ahmedmokireldinonline/id-extractor-android/releases/latest) |
+| **[MADAR](https://github.com/ahmedmokireldinonline/madar)** | A one-thumb arcade game for Android. | [APK](https://github.com/ahmedmokireldinonline/madar/releases/latest) |
 
 **Data-Pro** is the internal data-search tool I use inside the company: it searches large people-and-ID databases, merges several of them, and exports the results. It is a private repository and it is not published for download.
 
